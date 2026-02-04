@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+maintenance_parser_v1.py
+demo_session.sh
+run_demo.py
+test_email.txt
